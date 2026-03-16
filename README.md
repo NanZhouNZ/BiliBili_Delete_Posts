@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🗑️ BiliBili_Delet_Posts
+# 🗑️ BiliBili_Delete_Posts
 
 **批量清理 B 站个人动态的 Python 自动化脚本**
 
@@ -54,8 +54,8 @@
 ### 第一步：克隆仓库
 
 ```bash
-git clone https://github.com/你的用户名/BiliBili_Delet_Posts.git
-cd BiliBili_Delet_Posts
+git clone https://github.com/你的用户名/BiliBili_Delete_Posts.git
+cd BiliBili_Delete_Posts
 ```
 
 ### 第二步：创建虚拟环境（推荐）
